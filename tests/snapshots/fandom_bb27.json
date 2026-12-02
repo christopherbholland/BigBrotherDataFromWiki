@@ -21,7 +21,7 @@
   "Big Top Drop": {
    "description": "Aim balls down a tube in a predetermined amount of time or balls",
    "category": null,
-   "revid": 700157
+   "revid": 715630
   },
   "Binary Bridge": {
    "description": "Try to guess the correct path of tiles to reach the end.",
@@ -36,7 +36,7 @@
   "Blockbusters": {
    "description": "Knock down the giant billboards and then reconstruct the puzzle.",
    "category": null,
-   "revid": 700159
+   "revid": 715625
   },
   "Build the Bridge": {
    "description": "Build a bridge using two planks of different length",
@@ -101,7 +101,7 @@
   "Jetpack Attack": {
    "description": "Hold onto a moving object that swings back and forth",
    "category": null,
-   "revid": 691900
+   "revid": 715628
   },
   "Jury Statements": {
    "description": "Houseguests try to finish off the statement the juror says.",

@@ -71,7 +71,7 @@
   "Jetpack Attack": {
    "description": "Hold onto a moving object that swings back and forth",
    "category": null,
-   "revid": 691900
+   "revid": 715628
   },
   "Jury Statements": {
    "description": "Houseguests try to finish off the statement the juror says.",
@@ -141,7 +141,7 @@
   "Stacking": {
    "description": "Balance and stack coins/discs/boxes on a small podium then race back to stack more.",
    "category": null,
-   "revid": 678713
+   "revid": 715631
   },
   "The Black Box": {
    "description": "Inside a black box, search for objects and have the most after time runs out.",
